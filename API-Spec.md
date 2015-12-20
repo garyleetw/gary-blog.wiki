@@ -14,6 +14,7 @@
 | DELETE | v1.0 | /1/post/:id | Admin | 刪除指定文章 | findByIdAndRemove(_id)
 
 ### List Article
+~~~
 GET 1/post
 ~~~
 ### Read Article
