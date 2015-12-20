@@ -15,7 +15,7 @@
 
 ### List Article
 GET 1/post
-...
+~~~
 ### Read Article
 GET 1/post/:id
 ...
