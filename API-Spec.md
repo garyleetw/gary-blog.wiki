@@ -18,11 +18,13 @@
 GET 1/post
 ~~~
 ### Read Article
+~~~
 GET 1/post/:id
-...
+~~~
 
 ## Test Cases
 
 ### Post Article
-
+~~~
 $ curl -X POST http://localhost:3000/1/post?title=hello&message=HelloWorld
+~~~
